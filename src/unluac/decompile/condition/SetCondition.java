@@ -11,6 +11,9 @@ public class SetCondition implements Condition {
   public SetCondition(int line, int register) {
     this.line = line;
     this.register = register;
+    if(register < 0) {
+      throw new IllegalStateException();
+    }
   }
   
   @Override
